@@ -899,6 +899,21 @@
    "company": "Bitwarden",
    "title": "Senior Database Engineer",
    "reason": "We Work Remotely; database engineering role, not a fit"
+  },
+  {
+   "company": "Airbnb",
+   "title": "Software Engineer, Payments",
+   "reason": "We Work Remotely; payments backend role, not a fit"
+  },
+  {
+   "company": "Pinterest",
+   "title": "Solutions Engineer - Ads Product & Innovation",
+   "reason": "We Work Remotely; solutions engineering role, not a fit"
+  },
+  {
+   "company": "Bitwarden",
+   "title": "Senior Site Reliability Engineer - FedRAMP",
+   "reason": "We Work Remotely; SRE/FedRAMP role, not a fit"
   }
  ],
  "checkIns": [
@@ -1228,6 +1243,10 @@
   {
    "at": "2026-11-28T13:01Z",
    "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (554 listings): 0 new rows. HN November thread 0 new (237 top-level posts). Wider feeds not re-run (already swept this morning). No applications."
+  },
+  {
+   "at": "2026-11-29T04:01Z",
+   "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (554 listings): 0 new rows. HN November thread 0 new (237 top-level posts). Wider feeds: 9 new rows (the We Work Remotely front-end RSS returned 503 this run); 1 engineering lead logged (Airbnb Senior Web Engineer Profile & Community; unverified, not emailed), 3 screened out, the rest non-engineering. No applications."
   }
  ],
  "emailApplications": [
@@ -1573,6 +1592,12 @@
    "title": "Full-Stack Node.js & React Developer",
    "url": "https://himalayas.app/companies/human-power-bg/jobs/full-stack-node-js-react-developer",
    "note": "Himalayas, no location restriction ('join from anywhere'); recruiter for a Berlin corporate-startup platform; React/TypeScript, Apollo GraphQL, Node.js, PostgreSQL fit, but AWS Lambda, Python, Hasura and Airtable are unconfirmed; posted Nov 20; apply route not yet checked; not emailed (job-search mailbox not connected)."
+  },
+  {
+   "company": "Airbnb",
+   "title": "Senior Web Engineer, Profile & Community",
+   "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-web-engineer-profile-community",
+   "note": "We Work Remotely, 'Anywhere in the World'; Airbnb remote roles are often country-limited; not verified; not emailed (job-search mailbox not connected)."
   }
  ]
 }
