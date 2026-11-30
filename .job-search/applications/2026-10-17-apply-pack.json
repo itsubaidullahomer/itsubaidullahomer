@@ -914,6 +914,86 @@
    "company": "Bitwarden",
    "title": "Senior Site Reliability Engineer - FedRAMP",
    "reason": "We Work Remotely; SRE/FedRAMP role, not a fit"
+  },
+  {
+   "company": "Smartsheet",
+   "title": "Software Engineer II, AI Experience (Remote Eligible)",
+   "reason": "We Work Remotely; listing requires legal eligibility to work in the U.S. and telework from a registered U.S. location"
+  },
+  {
+   "company": "BeyondTrust",
+   "title": "Sr Software Development Engineer",
+   "reason": "We Work Remotely; .NET 10, Angular micro-frontends, Python Temporal workers and Amazon EKS/Entra ID/AWS IAM integrations, none of which are confirmed"
+  },
+  {
+   "company": "BeyondTrust",
+   "title": "Sr Site Reliability Engineer",
+   "reason": "We Work Remotely; SRE role, not a fit"
+  },
+  {
+   "company": "Airbnb",
+   "title": "Systems Engineer, Tech Foundations (Jira cloud)",
+   "reason": "We Work Remotely; Jira Cloud systems administration role, not a fit"
+  },
+  {
+   "company": "Clover Health",
+   "title": "Senior Data Scientist",
+   "reason": "We Work Remotely; data science role, not a fit"
+  },
+  {
+   "company": "Upstart",
+   "title": "Senior Applied Scientist",
+   "reason": "We Work Remotely; applied science role, not a fit"
+  },
+  {
+   "company": "Databricks",
+   "title": "Solutions Architect - Banking and Capital Markets (FINS)",
+   "reason": "We Work Remotely; pre-sales solutions architecture role, not a fit"
+  },
+  {
+   "company": "Rubrik",
+   "title": "Services Engineering Leader, Professional Services",
+   "reason": "We Work Remotely; professional services leadership role, not a fit"
+  },
+  {
+   "company": "Bybit",
+   "title": "P2P Regional Operations - Africa",
+   "reason": "We Work Remotely; operations role, not a fit"
+  },
+  {
+   "company": "Bybit",
+   "title": "[Fiat] Payment Operations Specialist - Brazil",
+   "reason": "We Work Remotely; operations role, not a fit"
+  },
+  {
+   "company": "Bybit",
+   "title": "[EU] Customer Excellence Lead, EU",
+   "reason": "We Work Remotely; customer support leadership role, not a fit"
+  },
+  {
+   "company": "Bybit",
+   "title": "[EU] Chief Product Officer EU",
+   "reason": "We Work Remotely; executive product role, not a fit"
+  },
+  {
+   "company": "OKX",
+   "title": "Senior Compliance Analyst",
+   "reason": "We Work Remotely; compliance role, not a fit"
+  },
+  {
+   "company": "OKX",
+   "title": "Senior AI Creative Innovator (Paid Ads)",
+   "reason": "We Work Remotely; marketing creative role, not a fit"
+  },
+  {
+   "company": "OKX",
+   "title": "MLRO, Indonesia",
+   "reason": "We Work Remotely; compliance officer role, not a fit"
+  },
+  {
+   "company": "OKX",
+   "title": "Institutional Relationship Management",
+   "reason": "We Work Remotely; sales role, not a fit"
   }
  ],
  "checkIns": [
@@ -1259,6 +1339,10 @@
   {
    "at": "2026-11-29T13:01Z",
    "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (515 listings): 0 new rows. HN November thread 0 new (237 top-level posts). Wider feeds not re-run (already swept this morning). No applications."
+  },
+  {
+   "at": "2026-11-30T04:04Z",
+   "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (551 listings): 0 new rows. HN November thread 0 new (236 top-level posts). Wider feeds (Remotive, RemoteOK, WWR; WWR back after Nov 29's 503): 16 new rows, all screened out (Smartsheet AI Experience needs U.S. work eligibility; BeyondTrust Sr SDE is .NET/Angular/Python/AWS; the rest are non-engineering). No applications."
   }
  ],
  "emailApplications": [
