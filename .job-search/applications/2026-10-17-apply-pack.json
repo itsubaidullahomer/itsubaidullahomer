@@ -1034,6 +1034,141 @@
    "company": "Bybit",
    "title": "Payment BD Lead",
    "reason": "We Work Remotely; business development role, not a fit"
+  },
+  {
+   "company": "Tasig",
+   "title": "Founding engineer, as an owner",
+   "reason": "HN December 2026 thread; remote US only (East Coast preferred), pre-funding"
+  },
+  {
+   "company": "Shepherd",
+   "title": "Engineering roles",
+   "reason": "HN December 2026 thread; onsite San Francisco/New York"
+  },
+  {
+   "company": "We The Flywheel",
+   "title": "Agentic QA Engineer",
+   "reason": "HN December 2026 thread; QA contract at 10-20 h/week built around AI-agent test prompting, not a fit"
+  },
+  {
+   "company": "Coveo",
+   "title": "Multiple roles",
+   "reason": "HN December 2026 thread; Canada/US only"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "Software developer (QEMU, Hexagon DSP)",
+   "reason": "HN December 2026 thread; remote Canada only; C/C++/Rust"
+  },
+  {
+   "company": "WireScreen",
+   "title": "Senior Software Engineer (Backend)",
+   "reason": "HN December 2026 thread; NYC hybrid"
+  },
+  {
+   "company": "Pensa",
+   "title": "Founding AI/ML Lead",
+   "reason": "HN December 2026 thread; San Francisco, U.S. person required"
+  },
+  {
+   "company": "BREAKFAST Studio",
+   "title": "Senior Software Engineer",
+   "reason": "HN December 2026 thread; onsite Brooklyn"
+  },
+  {
+   "company": "Affitor",
+   "title": "Software Engineer Intern",
+   "reason": "HN December 2026 thread; internship, SF Bay Area"
+  },
+  {
+   "company": "Dexa",
+   "title": "Lead Hardware Engineer, UAS / Drones",
+   "reason": "HN December 2026 thread; hardware role, onsite Dayton"
+  },
+  {
+   "company": "Prowork",
+   "title": "Senior SRE",
+   "reason": "HN December 2026 thread; SRE, onsite NYC/SF"
+  },
+  {
+   "company": "Pagyz",
+   "title": "CTO / Technical Co-Founder",
+   "reason": "HN December 2026 thread; hybrid Germany, co-founder equity role"
+  },
+  {
+   "company": "Starbridge",
+   "title": "Multiple roles",
+   "reason": "HN December 2026 thread; NYC; Starbridge already declined on Oct 21"
+  },
+  {
+   "company": "Mesmer",
+   "title": "Founding Engineer",
+   "reason": "HN December 2026 thread; onsite Berlin"
+  },
+  {
+   "company": "Furnace Direct",
+   "title": "Automation Engineer",
+   "reason": "HN December 2026 thread; local role, Cape Coral/Fort Myers FL"
+  },
+  {
+   "company": "Kernal AI",
+   "title": "AI Software Engineer",
+   "reason": "HN December 2026 thread; remote US; Python-focused"
+  },
+  {
+   "company": "Polaron",
+   "title": "Senior Software Engineer",
+   "reason": "HN December 2026 thread; hybrid London"
+  },
+  {
+   "company": "Provectus",
+   "title": "Senior Forward Deployed AI Architect (Claude, AWS)",
+   "reason": "HN December 2026 thread; hybrid NYC area, no sponsorship"
+  },
+  {
+   "company": "Bit Complete",
+   "title": "Engineering Manager / Senior Backend / Senior Full Stack / Senior Frontend / Intermediate Frontend",
+   "reason": "HN December 2026 thread; remote Canada or Brazil only"
+  },
+  {
+   "company": "ClearWatt",
+   "title": "Product Engineer",
+   "reason": "HN December 2026 thread; onsite London"
+  },
+  {
+   "company": "Fairstone Bank, N.A.",
+   "title": "Senior SRE",
+   "reason": "HN December 2026 thread; SRE, remote US"
+  },
+  {
+   "company": "PlantingSpace",
+   "title": "Backend Software Engineer",
+   "reason": "HN December 2026 thread; remote but hires predominantly in European time zones (own page), quarterly meet-ups in Europe"
+  },
+  {
+   "company": "Mastra",
+   "title": "AI Engineer",
+   "reason": "HN December 2026 thread; remote AMER or EMEA time zones only; wants a devtools engineer with recent AI-product experience (unconfirmed)"
+  },
+  {
+   "company": "SAF Group",
+   "title": "Software Developer",
+   "reason": "HN December 2026 thread; onsite Calgary"
+  },
+  {
+   "company": "Thinkwell",
+   "title": "AI Engineers / Full-Stack Developers",
+   "reason": "HN December 2026 thread; remote US only"
+  },
+  {
+   "company": "Enthought",
+   "title": "Senior Infrastructure Engineer",
+   "reason": "HN December 2026 thread; hybrid Tokyo, infrastructure role"
+  },
+  {
+   "company": "Newtyn Management",
+   "title": "Senior AI Engineer",
+   "reason": "HN December 2026 thread; NYC hybrid"
   }
  ],
  "checkIns": [
@@ -1411,6 +1546,10 @@
   {
    "at": "2026-12-01T13:01Z",
    "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (554 listings): 0 new rows. HN November thread 0 new (235 top-level posts); the December 'Who is hiring?' thread is not posted yet (extra check at 17:00 UTC). Wider feeds not re-run (swept this morning). No applications."
+  },
+  {
+   "at": "2026-12-01T17:01Z",
+   "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas pass (528 listings; 2 pages rate-limited): 0 new rows. HN November thread 0 new (235). HN December 'Who is hiring?' thread (item 50716606, posted 16:01 UTC) screened at 30 top-level posts: 27 screened out (onsite, US/Canada/EU-only, SRE/QA/hardware), 2 are candidate profiles posted in the wrong thread, 1 logged as a lead (Grist Labs Software Engineer, NYC or remote, apply by coding puzzle). No applications."
   }
  ],
  "emailApplications": [
@@ -1762,6 +1901,12 @@
    "title": "Senior Web Engineer, Profile & Community",
    "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-web-engineer-profile-community",
    "note": "We Work Remotely, 'Anywhere in the World'; Airbnb remote roles are often country-limited; not verified; not emailed (job-search mailbox not connected)."
+  },
+  {
+   "company": "Grist Labs",
+   "title": "Software Engineer",
+   "url": "https://news.ycombinator.com/item?id=50716993",
+   "note": "HN December 2026 thread; 'NYC OR REMOTE', $100k-$120k + equity, no visa sponsorship; TypeScript/Node.js/SQL fit, Python unconfirmed; application is a coding puzzle (github.com/gristlabs/frame-order), no hiring email; remote eligibility not verified (job page sits behind a bot check); not emailed (job-search mailbox not connected)."
   }
  ]
 }
