@@ -994,6 +994,46 @@
    "company": "OKX",
    "title": "Institutional Relationship Management",
    "reason": "We Work Remotely; sales role, not a fit"
+  },
+  {
+   "company": "Clover Health",
+   "title": "Senior Software Developer - Canada",
+   "reason": "We Work Remotely; Canada role per its title"
+  },
+  {
+   "company": "Clover Health",
+   "title": "Senior Software Developer, Agentic AI - Canada",
+   "reason": "We Work Remotely; Canada role per its title"
+  },
+  {
+   "company": "Affirm",
+   "title": "Financial Model Risk Management Lead",
+   "reason": "We Work Remotely; finance risk role, not a fit"
+  },
+  {
+   "company": "Coinbase",
+   "title": "Internal Audit Senior Associate, Operations & Compliance",
+   "reason": "We Work Remotely; audit role, not a fit"
+  },
+  {
+   "company": "Databricks",
+   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+   "reason": "We Work Remotely; pre-sales solutions architecture role, not a fit"
+  },
+  {
+   "company": "Instacart",
+   "title": "Insights Lead, Instacart Business",
+   "reason": "We Work Remotely; analytics role, not a fit"
+  },
+  {
+   "company": "Coinbase",
+   "title": "Inbound Specialist II, Premium & Wealth",
+   "reason": "We Work Remotely; customer operations role, not a fit"
+  },
+  {
+   "company": "Bybit",
+   "title": "Payment BD Lead",
+   "reason": "We Work Remotely; business development role, not a fit"
   }
  ],
  "checkIns": [
@@ -1355,6 +1395,10 @@
   {
    "at": "2026-11-30T13:01Z",
    "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (554 listings): 0 new rows. HN November thread 0 new (235 top-level posts). Wider feeds not re-run (swept this morning). No applications."
+  },
+  {
+   "at": "2026-12-01T04:01Z",
+   "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (554 listings): 0 new rows. HN November thread 0 new (235 top-level posts); the December 'Who is hiring?' thread is not posted yet. Wider feeds (Remotive, RemoteOK, WWR): 9 new rows (8 distinct), all screened out (two Clover Health roles are Canada-only; the rest are non-engineering). No applications."
   }
  ],
  "emailApplications": [
