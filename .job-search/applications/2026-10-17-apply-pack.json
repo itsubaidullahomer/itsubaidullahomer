@@ -1494,6 +1494,21 @@
    "company": "Virtusan",
    "title": "Senior AI Engineer",
    "reason": "HN December 2026 thread; remote EU only, AI specialist"
+  },
+  {
+   "company": "Channable",
+   "title": "Senior Engineering Managers / Software Engineer",
+   "reason": "HN December 2026 thread; hybrid from Utrecht"
+  },
+  {
+   "company": "sustaind",
+   "title": "(Senior) Product Engineer",
+   "reason": "HN December 2026 thread; join.com listing says Remote (Deutschland) and asks for good German; React/TypeScript fit but NestJS 3+ years and BullMQ unconfirmed"
+  },
+  {
+   "company": "Common Prefix",
+   "title": "Senior Software Engineer",
+   "reason": "HN December 2026 thread; asks 5+ years (TypeScript confirmed at 4) and mostly Rust and Go (unconfirmed); form-only application; remote scope not stated (role page is a JS-only Notion page)"
   }
  ],
  "checkIns": [
@@ -1887,6 +1902,10 @@
   {
    "at": "2026-12-02T10:01Z",
    "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas pass (412 listings; 8 pages rate-limited): 0 new rows. HN December thread: 7 new top-level posts (95 total), all screened out (Canada/US/EU-only, Belgium hybrid, London onsite, a commission-only sales role). Wider feeds not re-run (swept this morning). No applications."
+  },
+  {
+   "at": "2026-12-02T13:01Z",
+   "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (550 listings): 0 new rows. HN December thread: 3 new top-level posts (98 total), all screened out (Utrecht hybrid; sustaind remote Germany with German required; Common Prefix wants 5+ years in mostly Rust/Go). Wider feeds not re-run (swept this morning). No applications."
   }
  ],
  "emailApplications": [
