@@ -1464,6 +1464,36 @@
    "company": "Seeing Systems",
    "title": "Software Engineering Intern (OCaml)",
    "reason": "HN December 2026 thread; onsite London internship, OCaml"
+  },
+  {
+   "company": "Pulse",
+   "title": "Commission-only appointment setter",
+   "reason": "HN December 2026 thread; commission-only cold-calling role, not engineering"
+  },
+  {
+   "company": "Desana",
+   "title": "Intermediate Software Developer, Business Ops Automation",
+   "reason": "HN December 2026 thread; remote Canada (ON, QC, Atlantic) only"
+  },
+  {
+   "company": "OpenRent",
+   "title": "Engineering roles",
+   "reason": "HN December 2026 thread; London onsite with part remote"
+  },
+  {
+   "company": "Grafana Labs",
+   "title": "Senior Fullstack Engineer (Catalog / Plugins)",
+   "reason": "HN December 2026 thread; remote US/Canada only; Go, TypeScript and Kubernetes"
+  },
+  {
+   "company": "Odoo",
+   "title": "Software Developer (Python / JavaScript)",
+   "reason": "HN December 2026 thread; hybrid Belgium 3 days/week, Python backend"
+  },
+  {
+   "company": "Virtusan",
+   "title": "Senior AI Engineer",
+   "reason": "HN December 2026 thread; remote EU only, AI specialist"
   }
  ],
  "checkIns": [
@@ -1853,6 +1883,10 @@
   {
    "at": "2026-12-02T07:01Z",
    "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (550 listings): 0 new rows. HN December thread: 6 new top-level posts (89 total), 5 employer posts screened out (hybrid/onsite or US-only), 1 candidate profile. Wider feeds not re-run (swept this morning). No applications."
+  },
+  {
+   "at": "2026-12-02T10:01Z",
+   "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas pass (412 listings; 8 pages rate-limited): 0 new rows. HN December thread: 7 new top-level posts (95 total), all screened out (Canada/US/EU-only, Belgium hybrid, London onsite, a commission-only sales role). Wider feeds not re-run (swept this morning). No applications."
   }
  ],
  "emailApplications": [
