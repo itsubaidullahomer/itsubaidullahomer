@@ -1439,6 +1439,31 @@
    "company": "Bybit",
    "title": "TradFi Solution Expert",
    "reason": "We Work Remotely; trading solutions role, not a fit"
+  },
+  {
+   "company": "WorkWhile",
+   "title": "Senior Software Engineers (Backend, Full Stack)",
+   "reason": "HN December 2026 thread; hybrid SF/NY/Toronto"
+  },
+  {
+   "company": "MONUMENTAL",
+   "title": "Engineering roles",
+   "reason": "HN December 2026 thread; onsite Amsterdam, robotics"
+  },
+  {
+   "company": "Quiet Computing",
+   "title": "Engineering roles",
+   "reason": "HN December 2026 thread; onsite SF, phone OS"
+  },
+  {
+   "company": "Unnamed health-software company",
+   "title": "Software engineer",
+   "reason": "HN December 2026 thread; remote US only, C#/.NET required"
+  },
+  {
+   "company": "Seeing Systems",
+   "title": "Software Engineering Intern (OCaml)",
+   "reason": "HN December 2026 thread; onsite London internship, OCaml"
   }
  ],
  "checkIns": [
@@ -1824,6 +1849,10 @@
   {
    "at": "2026-12-02T04:03Z",
    "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (551 listings): 0 new rows. HN December thread 50716606: 53 new top-level posts (83 total); 44 employer posts screened out (US/Canada/EU/India-only, onsite, time-zone limits, or no matching role; FUTO and DuckDuckGo checked on their own boards), the rest are candidate profiles or comments. Wider feeds: 18 new rows; Fluence Full-Stack (worldwide) screened out on its AWS-production requirement, Clover Health roles on Python/Ruby/Go/C/Java, two Airbnb web roles logged as form-only leads (US pay range, eligibility unverified), the rest non-engineering. No applications."
+  },
+  {
+   "at": "2026-12-02T07:01Z",
+   "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (550 listings): 0 new rows. HN December thread: 6 new top-level posts (89 total), 5 employer posts screened out (hybrid/onsite or US-only), 1 candidate profile. Wider feeds not re-run (swept this morning). No applications."
   }
  ],
  "emailApplications": [
