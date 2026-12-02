@@ -1169,6 +1169,276 @@
    "company": "Newtyn Management",
    "title": "Senior AI Engineer",
    "reason": "HN December 2026 thread; NYC hybrid"
+  },
+  {
+   "company": "Klara Systems",
+   "title": "Technical Sales Manager",
+   "reason": "HN December 2026 thread; sales role, remote EST"
+  },
+  {
+   "company": "Brokurz",
+   "title": "Founding Engineer",
+   "reason": "HN December 2026 thread; Florida preferred, US remote only"
+  },
+  {
+   "company": "FUTO",
+   "title": "Senior P2P Media Developer - Harbor / Mobile Developer - Immich",
+   "reason": "HN December 2026 thread; remote worldwide, but the open roles (Lever) are P2P media and mobile (Immich), not the React/Node web profile"
+  },
+  {
+   "company": "Pond AI",
+   "title": "Head of Engineering",
+   "reason": "HN December 2026 thread; onsite San Francisco"
+  },
+  {
+   "company": "Baton",
+   "title": "Engineering roles",
+   "reason": "HN December 2026 thread; San Francisco hybrid"
+  },
+  {
+   "company": "Synteq",
+   "title": "SRE/SWE and ops roles",
+   "reason": "HN December 2026 thread; onsite Austin/Chicago or remote US"
+  },
+  {
+   "company": "Sumble",
+   "title": "Full-stack engineers and other roles",
+   "reason": "HN December 2026 thread; remote US only"
+  },
+  {
+   "company": "TrueBiz",
+   "title": "Senior Applied Scientist",
+   "reason": "HN December 2026 thread; remote US/Canada, applied science"
+  },
+  {
+   "company": "Checkly",
+   "title": "Senior Product Engineer (Incident Response)",
+   "reason": "HN December 2026 thread; remote UTC-3 to UTC+3 only (Pakistan is UTC+5)"
+  },
+  {
+   "company": "Beacon AI",
+   "title": "Engineering roles",
+   "reason": "HN December 2026 thread; San Carlos hybrid, U.S. persons only"
+  },
+  {
+   "company": "The Smyth Group",
+   "title": "Senior Fullstack Software Engineer (React / Node.js)",
+   "reason": "HN December 2026 thread; remote US only, W-2"
+  },
+  {
+   "company": "Lyra",
+   "title": "Applied AI Engineer",
+   "reason": "HN December 2026 thread; SF hybrid, US citizenship required"
+  },
+  {
+   "company": "Namespace",
+   "title": "Product Engineer and other roles",
+   "reason": "HN December 2026 thread; US/Switzerland/Germany/UK locations"
+  },
+  {
+   "company": "Hightouch",
+   "title": "Multiple roles",
+   "reason": "HN December 2026 thread; remote US or Canada"
+  },
+  {
+   "company": "Applied Physics Laboratory University of Washington",
+   "title": "Embedded Firmware Engineer",
+   "reason": "HN December 2026 thread; onsite/hybrid Seattle, firmware"
+  },
+  {
+   "company": "Sidekick Labs",
+   "title": "Senior Technical Product Manager",
+   "reason": "HN December 2026 thread; product management, US time zones"
+  },
+  {
+   "company": "Paramark",
+   "title": "Software Engineer (L4)",
+   "reason": "HN December 2026 thread; SF hybrid or remote US"
+  },
+  {
+   "company": "Distru",
+   "title": "AI Product Engineer",
+   "reason": "HN December 2026 thread; remote Americas & Europe only"
+  },
+  {
+   "company": "InterviewSparrow",
+   "title": "Staff Software Engineer (MERN + LangChain)",
+   "reason": "HN December 2026 thread; remote India only"
+  },
+  {
+   "company": "SwingVision",
+   "title": "Engineering roles",
+   "reason": "HN December 2026 thread; Berkeley"
+  },
+  {
+   "company": "Middesk",
+   "title": "Engineering roles",
+   "reason": "HN December 2026 thread; NYC/SF hybrid"
+  },
+  {
+   "company": "DuckDuckGo",
+   "title": "Senior Backend / Web Security / Privacy Engineer",
+   "reason": "HN December 2026 thread; Ashby board shows backend remote in USA and named EU countries, other engineering roles are security/privacy/data science; no web front-end opening"
+  },
+  {
+   "company": "Uncountable",
+   "title": "Full-Stack Engineering",
+   "reason": "HN December 2026 thread; in-person NY/SF/London/Toronto"
+  },
+  {
+   "company": "PostHog",
+   "title": "Technical CSMs, SRE, PM, AI Research Engineer and others",
+   "reason": "HN December 2026 thread; hires GMT-8 to GMT+2 only, no matching role"
+  },
+  {
+   "company": "Confidential micro SaaS",
+   "title": "CTO",
+   "reason": "HN December 2026 thread; remote EU only"
+  },
+  {
+   "company": "Eagle",
+   "title": "Staff Software Engineer and others",
+   "reason": "HN December 2026 thread; onsite NYC"
+  },
+  {
+   "company": "outGoing",
+   "title": "Software Engineer",
+   "reason": "HN December 2026 thread; Lisbon hybrid or Lanzarote onsite"
+  },
+  {
+   "company": "CoVar",
+   "title": "Engineering roles",
+   "reason": "HN December 2026 thread; Durham/McLean hybrid"
+  },
+  {
+   "company": "qSpark",
+   "title": "Data Center Operations Engineer",
+   "reason": "HN December 2026 thread; onsite New Jersey"
+  },
+  {
+   "company": "Radar Labs",
+   "title": "Software Engineers",
+   "reason": "HN December 2026 thread; remote US or NYC"
+  },
+  {
+   "company": "Peregrine",
+   "title": "Staff/Senior SWE",
+   "reason": "HN December 2026 thread; in-office SF/NYC/DC"
+  },
+  {
+   "company": "Clio",
+   "title": "Engineering roles",
+   "reason": "HN December 2026 thread; remote USA + Canada"
+  },
+  {
+   "company": "ML6",
+   "title": "Senior AI Engineer",
+   "reason": "HN December 2026 thread; EU onsite/hybrid, Python"
+  },
+  {
+   "company": "Mary & Pip",
+   "title": "Full-Stack Software Engineer",
+   "reason": "HN December 2026 thread; remote US only"
+  },
+  {
+   "company": "Don't Use This Code",
+   "title": "Training & Consulting",
+   "reason": "HN December 2026 thread; remote US-only, Python training"
+  },
+  {
+   "company": "Sluicebox",
+   "title": "Senior AI Product Engineer",
+   "reason": "HN December 2026 thread; remote US"
+  },
+  {
+   "company": "Prophet Town LLC",
+   "title": "Various Software Engineering Roles",
+   "reason": "HN December 2026 thread; US remote and hybrid"
+  },
+  {
+   "company": "Hand",
+   "title": "Founding Systems Engineers",
+   "reason": "HN December 2026 thread; in-person Sydney"
+  },
+  {
+   "company": "Leny",
+   "title": "Founding Engineer, Senior Full-Stack Engineer (AI)",
+   "reason": "HN December 2026 thread; Fort Lauderdale hybrid"
+  },
+  {
+   "company": "CX2",
+   "title": "Signal Processing Engineer",
+   "reason": "HN December 2026 thread; onsite El Segundo"
+  },
+  {
+   "company": "Microcom",
+   "title": "Generative AI Engineer",
+   "reason": "HN December 2026 thread; remote India only, Python"
+  },
+  {
+   "company": "Robo OI",
+   "title": "Research/Content interns",
+   "reason": "HN December 2026 thread; onsite SF internships"
+  },
+  {
+   "company": "Covenant Biosciences",
+   "title": "Founding ML & computational leads",
+   "reason": "HN December 2026 thread; US remote/hybrid, ML"
+  },
+  {
+   "company": "Artefact / AUREVIA / StarBox",
+   "title": "Non-engineering or unclear posts",
+   "reason": "HN December 2026 thread; vague non-engineering roles in US/Canada/Europe"
+  },
+  {
+   "company": "Fluence International, Inc.",
+   "title": "Full-Stack Developer",
+   "reason": "Remotive; worldwide contract, React/Next.js/TypeScript fit, but requires hands-on AWS production experience (no major-cloud production claim allowed) plus a Clerk/Convex/n8n take-home; listing also embeds an instruction aimed at AI agents"
+  },
+  {
+   "company": "Clover Health",
+   "title": "Senior Software Engineer",
+   "reason": "We Work Remotely; Counterpart Health listing asks 5+ years in Python, Ruby, Go, C or Java"
+  },
+  {
+   "company": "Clover Health",
+   "title": "Senior Software Engineer, Interoperability",
+   "reason": "We Work Remotely; Clover Health engineering roles list Python/Ruby/Go/C/Java (checked on the Senior Software Engineer listing)"
+  },
+  {
+   "company": "Clover Health",
+   "title": "Senior Software Engineer, Agentic AI",
+   "reason": "We Work Remotely; Clover Health engineering roles list Python/Ruby/Go/C/Java (checked on the Senior Software Engineer listing)"
+  },
+  {
+   "company": "Clover Health",
+   "title": "Senior Software Developer (R&D) - Canada",
+   "reason": "We Work Remotely; Canada role per its title"
+  },
+  {
+   "company": "Databricks",
+   "title": "Solutions Architect - Digital Native Business (Healthtech / Geo / DNB) and Consumer Packaged Goods (CPG)",
+   "reason": "We Work Remotely; pre-sales solutions architecture roles, not a fit"
+  },
+  {
+   "company": "Mercury",
+   "title": "Senior Data Scientist (Risk ML / Growth / Credit and Lending ML), Senior Data Analyst - Reconciliation",
+   "reason": "We Work Remotely; data roles, not a fit"
+  },
+  {
+   "company": "Celonis",
+   "title": "Client Value Partner, Electrical & Industrial Manufacturing",
+   "reason": "We Work Remotely; client role, not a fit"
+  },
+  {
+   "company": "Coinbase",
+   "title": "International Expansion Operations Associate",
+   "reason": "We Work Remotely; operations role, not a fit"
+  },
+  {
+   "company": "Bybit",
+   "title": "TradFi Solution Expert",
+   "reason": "We Work Remotely; trading solutions role, not a fit"
   }
  ],
  "checkIns": [
@@ -1550,6 +1820,10 @@
   {
    "at": "2026-12-01T17:01Z",
    "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas pass (528 listings; 2 pages rate-limited): 0 new rows. HN November thread 0 new (235). HN December 'Who is hiring?' thread (item 50716606, posted 16:01 UTC) screened at 30 top-level posts: 27 screened out (onsite, US/Canada/EU-only, SRE/QA/hardware), 2 are candidate profiles posted in the wrong thread, 1 logged as a lead (Grist Labs Software Engineer, NYC or remote, apply by coding puzzle). No applications."
+  },
+  {
+   "at": "2026-12-02T04:03Z",
+   "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (551 listings): 0 new rows. HN December thread 50716606: 53 new top-level posts (83 total); 44 employer posts screened out (US/Canada/EU/India-only, onsite, time-zone limits, or no matching role; FUTO and DuckDuckGo checked on their own boards), the rest are candidate profiles or comments. Wider feeds: 18 new rows; Fluence Full-Stack (worldwide) screened out on its AWS-production requirement, Clover Health roles on Python/Ruby/Go/C/Java, two Airbnb web roles logged as form-only leads (US pay range, eligibility unverified), the rest non-engineering. No applications."
   }
  ],
  "emailApplications": [
@@ -1907,6 +2181,18 @@
    "title": "Software Engineer",
    "url": "https://news.ycombinator.com/item?id=50716993",
    "note": "HN December 2026 thread; 'NYC OR REMOTE', $100k-$120k + equity, no visa sponsorship; TypeScript/Node.js/SQL fit, Python unconfirmed; application is a coding puzzle (github.com/gristlabs/frame-order), no hiring email; remote eligibility not verified (job page sits behind a bot check); not emailed (job-search mailbox not connected)."
+  },
+  {
+   "company": "Airbnb",
+   "title": "Software Engineer, Profile & Community, Web",
+   "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web",
+   "note": "We Work Remotely, 'Anywhere in the World'; 3+ years web at scale, JavaScript/TypeScript, React, GraphQL; listing shows a USD 162k-186k pay range, so remote eligibility outside the US is doubtful and not verified; apply via Airbnb's careers form; not emailed (job-search mailbox not connected)."
+  },
+  {
+   "company": "Airbnb",
+   "title": "Software Engineer, Passport & Commerce, Web",
+   "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web",
+   "note": "We Work Remotely, 'Anywhere in the World'; 3+ years web at scale, JavaScript/TypeScript, React, GraphQL; listing shows a USD 162k-186k pay range, so remote eligibility outside the US is doubtful and not verified; apply via Airbnb's careers form; not emailed (job-search mailbox not connected)."
   }
  ]
 }
