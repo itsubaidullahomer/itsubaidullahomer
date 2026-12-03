@@ -1789,6 +1789,26 @@
    "company": "ArtCraft",
    "title": "Senior Backend Engineers",
    "reason": "HN December 2026 thread; onsite San Francisco"
+  },
+  {
+   "company": "Phaselaw",
+   "title": "Support Engineer",
+   "reason": "HN December 2026 thread; remote UK only, support role"
+  },
+  {
+   "company": "LINKIT",
+   "title": "Platform Engineer / SRE / DevOps Engineer",
+   "reason": "HN December 2026 thread; Utrecht hybrid, platform/SRE"
+  },
+  {
+   "company": "Odoo",
+   "title": "Software Developer (Python / JavaScript)",
+   "reason": "HN December 2026 thread; hybrid near Brussels (relocation with visa sponsorship), Python backend; relocation not yet confirmed by owner"
+  },
+  {
+   "company": "Literal Labs",
+   "title": "Full Stack, FDE, ML Eng, ML Researcher, DevOps",
+   "reason": "HN December 2026 thread; remote UK/EU only"
   }
  ],
  "checkIns": [
@@ -2194,6 +2214,10 @@
   {
    "at": "2026-12-03T07:02Z",
    "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (555 listings): 0 new rows. HN December thread: 2 new top-level posts (136 total after removals), both screened out (remote US only; onsite SF). Wider feeds not re-run (swept this morning). No applications."
+  },
+  {
+   "at": "2026-12-03T10:00Z",
+   "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (553 listings): 0 new rows. HN December thread: 5 new top-level posts (141 total); 4 screened out (UK/EU-only, Utrecht/Belgium hybrid), StaysUp AgentBus founding engineer logged as a form-only lead (remote with 2h CET overlap; TypeScript/React cockpit but Go core and AI-agent fluency unconfirmed). Wider feeds not re-run (swept this morning). No applications."
   }
  ],
  "emailApplications": [
@@ -2569,6 +2593,12 @@
    "title": "Software Engineer",
    "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer",
    "note": "We Work Remotely, 'Anywhere in the World'; 2+ years, stack C#/.NET, TypeScript, React, SQL, Azure/AWS (TypeScript/React/SQL confirmed; C#/.NET and cloud production unconfirmed); USD 98k-120k base with US geo-tiers (SF/NYC/Seattle), so likely US-only; eligibility unverified; apply via Carrot's careers form; not emailed (job-search mailbox not connected)."
+  },
+  {
+   "company": "StaysUp",
+   "title": "AI Engineer / Founding Engineer (AgentBus)",
+   "url": "https://news.ycombinator.com/item?id=50742258",
+   "note": "HN December 2026 thread; REMOTE with 2h CET overlap (workable from Pakistan, UTC+5); full-time or contract; cockpit is TypeScript/React (confirmed), core is Go and the role stresses distributed-systems design (queues, leases, fencing) and fluency with AI coding agents (all unconfirmed; owner has not answered on daily AI coding tools); apply via the staysup.io/apply form (JS-rendered, no hiring email found); not applied."
   }
  ]
 }
