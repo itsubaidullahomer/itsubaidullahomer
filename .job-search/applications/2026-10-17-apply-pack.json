@@ -1779,6 +1779,16 @@
    "company": "Affirm",
    "title": "Implementation Specialist I",
    "reason": "We Work Remotely; implementation role, not engineering"
+  },
+  {
+   "company": "Cribl",
+   "title": "Staff / Senior Staff Software Engineer, AI Systems",
+   "reason": "HN December 2026 thread; remote US only, staff level"
+  },
+  {
+   "company": "ArtCraft",
+   "title": "Senior Backend Engineers",
+   "reason": "HN December 2026 thread; onsite San Francisco"
   }
  ],
  "checkIns": [
@@ -2180,6 +2190,10 @@
   {
    "at": "2026-12-03T04:02Z",
    "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (555 listings): 0 new rows. HN December thread: 47 new top-level posts (136 total; the thread got a second front-page run); 45 employer posts screened out (onsite, US/EU/UK/Canada-only, commission-only, Tether excluded; Runway checked on its Ashby board: US-located, 5+ years), plus a moderator note and a recruiter post. Wider feeds: 10 new rows, Carrot Software Engineer logged as a form-only lead (US pay range, eligibility unverified), the rest screened out. No applications."
+  },
+  {
+   "at": "2026-12-03T07:02Z",
+   "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (555 listings): 0 new rows. HN December thread: 2 new top-level posts (136 total after removals), both screened out (remote US only; onsite SF). Wider feeds not re-run (swept this morning). No applications."
   }
  ],
  "emailApplications": [
