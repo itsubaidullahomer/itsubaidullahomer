@@ -1809,6 +1809,21 @@
    "company": "Literal Labs",
    "title": "Full Stack, FDE, ML Eng, ML Researcher, DevOps",
    "reason": "HN December 2026 thread; remote UK/EU only"
+  },
+  {
+   "company": "Evenstamp",
+   "title": "Systems / Security Engineer",
+   "reason": "HN December 2026 thread; remote with a published email (jobs@evenstamp.com), but the work is a Rust backend, eBPF probes and Linux networking (unconfirmed); the Next.js dashboard is a side part"
+  },
+  {
+   "company": "Kadoa",
+   "title": "Forward Deployed Web Scraping Engineer",
+   "reason": "HN December 2026 thread; asks 3+ years of web scraping with Puppeteer/Playwright/Selenium, anti-blocking and detection circumvention, Kubernetes/GCP (unconfirmed); form-only application"
+  },
+  {
+   "company": "Watershed",
+   "title": "AI engineers (senior/staff)",
+   "reason": "HN December 2026 thread; London onsite 4 days/week"
   }
  ],
  "checkIns": [
@@ -2218,6 +2233,10 @@
   {
    "at": "2026-12-03T10:00Z",
    "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (553 listings): 0 new rows. HN December thread: 5 new top-level posts (141 total); 4 screened out (UK/EU-only, Utrecht/Belgium hybrid), StaysUp AgentBus founding engineer logged as a form-only lead (remote with 2h CET overlap; TypeScript/React cockpit but Go core and AI-agent fluency unconfirmed). Wider feeds not re-run (swept this morning). No applications."
+  },
+  {
+   "at": "2026-12-03T13:01Z",
+   "summary": "Mail NOT checked: one small metadata-only search showed the Gmail connector is still signed in to a different Google account, not the job-search mailbox, so nothing more was read and nothing was sent. Himalayas full pass (552 listings): 0 new rows. HN December thread: 4 new top-level posts (145 total); 3 employer posts screened out (Evenstamp Rust/eBPF, Kadoa web-scraping/anti-bot, Watershed London onsite) and 1 comment. Wider feeds not re-run (swept this morning). No applications."
   }
  ],
  "emailApplications": [
